@@ -9,8 +9,6 @@ For organisational and product context, see `CONTEXT.md` in this repo.
 ## Git workflow
 
 - Production branch: `main`
-- `main` is protected by an org-level ruleset. You cannot push directly to it.
-- Always create a feature branch, commit there, and open a PR.
 - Branch naming: `claude/{short-description}` or `feat/{short-description}`
 - PRs require 1 approval before merging.
 - The `platform` team has bypass permissions for emergencies only.
@@ -34,7 +32,6 @@ For organisational and product context, see `CONTEXT.md` in this repo.
 
 ## What not to do
 
-- Do not push to `main` directly.
 - Do not delete branches that have open PRs.
 - Do not install new dependencies without justification in the PR description.
 - Do not commit build artifacts (`dist/`, `node_modules/`, `.cache/`).
